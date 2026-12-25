@@ -1,16 +1,18 @@
-# Discovery and package validation
+# Discovery and validation
 
 ## Purpose
 
-This document records questions and proposed validation expectations that remain open for the ConditionInsightForge shared analytics capability. It is not an approved package contract, architecture, safety standard, or release gate.
+This document records questions and proposed validation expectations that remain open for the ConditionInsightForge industrial asset-health analytics concept. It is not an approved product specification, architecture, safety standard, or release gate.
 
-## Ownership and consumers
+## Ownership, consumers, and delivery form
 
-- Which existing repository or organization should own and maintain the shared capability?
-- Who is accountable for releases, security updates, compatibility, and support?
-- Which two or more concrete products will consume the capability?
-- Have those consumer maintainers explicitly confirmed the need and the intended boundary?
-- Which analytics are truly shared, and which belong in asset-specific products?
+- Who is accountable for the product concept and its long-term maintenance?
+- Which user groups and consuming products have a validated need?
+- What evidence would confirm distinct value rather than duplication?
+- Which delivery form best matches confirmed use cases, dependencies, lifecycle, and support needs?
+- What interfaces, compatibility expectations, and change-management practices would intended users require?
+- What evidence, if any, would justify a separately distributed component or independently operated service?
+- How should ownership boundaries with telemetry sources and asset-specific workflows be maintained?
 
 ## Sensor and asset context
 
@@ -36,14 +38,14 @@ This document records questions and proposed validation expectations that remain
 - How should uncertainty, censoring, changing maintenance practices, and asset heterogeneity be handled?
 - What evidence is needed before an estimate may be used for planning?
 
-## Package governance
+## Technical and compatibility questions
 
-- Which programming languages and runtimes are actually needed?
-- What stable input/output contract is common across confirmed consumers?
-- Which dependencies, compatibility guarantees, and deprecation policy are required?
-- Which conformance fixtures and consumer acceptance tests will validate behavior?
-- What versioning and release process can the accountable maintainer support?
-- Is a package truly the smallest suitable distribution form, or is extension of an existing owner preferable?
+- Which programming languages and runtimes, if any, are required by validated use cases?
+- What input/output expectations are common across intended users?
+- Which dependencies, compatibility expectations, and change-management needs should be considered?
+- What representative evidence would help compare possible delivery forms?
+- What versioning and support expectations do intended users require?
+- What information is still missing before any technical or distribution choice can be evaluated?
 
 ## Safety, privacy, and operational authority
 
@@ -74,6 +76,6 @@ Useful evidence may eventually include authorized representative telemetry, docu
 
 ## Decisions intentionally left open
 
-No architecture or package implementation decision is established by this document. It does not choose sensor protocols, feature algorithms, baseline methods, fault taxonomies, remaining-life models, programming languages, runtimes, package registries, schemas, APIs, databases, deployment topology, or release processes.
+No architecture or implementation decision is established by this document. It does not choose sensor protocols, feature algorithms, baseline methods, fault taxonomies, remaining-life models, programming languages, runtimes, distribution registries, schemas, APIs, databases, deployment topology, or release processes.
 
-Those decisions should follow confirmed consumers, an accountable owner, source permissions, package-entry criteria, and measurable conformance evidence rather than being inferred from this discovery note.
+Any future decisions should follow validated user needs, accountable ownership, source permissions, and measurable evidence rather than being inferred from this discovery note.

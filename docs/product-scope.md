@@ -4,7 +4,7 @@
 
 ConditionInsightForge is a proposed shared analytics capability for reusable industrial asset-health functions. It is not a second telemetry platform, an end-to-end asset-monitoring service, or an autonomous maintenance controller.
 
-The current portfolio disposition is **DEFER standalone repository; PACKAGE/EXTEND by default**.
+No standalone-service, package, or extension decision is established by this document.
 
 ## Proposed reusable capability areas
 
@@ -22,7 +22,7 @@ The current portfolio disposition is **DEFER standalone repository; PACKAGE/EXTE
 
 Consumers retain responsibility for telemetry ingestion, asset identity, operating context, asset-specific taxonomies, alert thresholds, maintenance scheduling, operational control, and safety decisions.
 
-A shared capability must not infer that it has permission to collect telemetry or control an asset merely because a consuming product can call its package or API.
+The capability must not assume permission to collect telemetry or control an asset merely because another product uses its outputs or interface.
 
 ## Product-level expectations
 
@@ -36,16 +36,15 @@ Future outputs should:
 
 These are expectations to validate, not measured properties or existing implementation guarantees.
 
-## Package entry criteria
+## Open ownership and delivery questions
 
-The shared capability should remain with an accountable existing owner unless all package-entry criteria are met:
-
-1. A named accountable maintainer and canonical repository home are assigned.
-2. At least two concrete consumers are identified and explicitly confirmed by the maintainer; planning mappings alone do not count.
-3. A stable versioned contract, dependency policy, supported runtimes, compatibility, and deprecation strategy are defined.
-4. Consumer-facing acceptance tests and conformance fixtures are available.
-5. Evidence shows that a package, SDK, adapter, or contract is the smallest suitable distribution form.
-6. A separate service is not proposed without evidence of an independent deployment and versioning lifecycle.
+- Who is accountable for the product concept and its long-term maintenance?
+- Which user groups and consuming products have a validated need?
+- What evidence would confirm distinct value rather than duplication?
+- Which delivery form best matches confirmed use cases, dependencies, lifecycle, and support needs?
+- What interfaces, compatibility expectations, and change-management practices would intended users require?
+- What evidence, if any, would justify a separately distributed component or independently operated service?
+- How should ownership boundaries with telemetry sources and asset-specific workflows be maintained?
 
 ## Non-goals and boundaries
 
@@ -55,8 +54,8 @@ The shared capability should remain with an accountable existing owner unless al
 - **Not guaranteed RUL.** Estimated remaining life is uncertain and context-dependent.
 - **Not maintenance control.** The capability does not schedule, approve, or execute maintenance.
 - **Not safety certification.** No equipment-safety guarantee or regulatory certification is claimed.
-- **Not a proven deployed package.** This documentation does not establish implementation, adopters, conformance, or operational performance.
+- **Not a proven deployed capability.** This documentation does not establish implementation, adopters, conformance, or operational performance.
 
 ## Relationship to implementation
 
-This document does not prescribe a signal-processing stack, sensor protocol, data model, algorithm, model provider, package language, runtime, API, database, deployment topology, or release process. Those choices require confirmed consumers and an accountable package owner.
+This document does not prescribe a signal-processing stack, sensor protocol, data model, algorithm, model provider, package language, runtime, API, database, deployment topology, or release process. Those choices require validated user needs and accountable product ownership.

@@ -4,7 +4,7 @@
 
 ConditionInsightForge is a proposed shared capability for analyzing industrial sensor signals and deriving reusable asset-health insight. Its intended areas include sensor feature extraction, condition baselines, anomaly and fault patterns, degradation signals, and remaining-useful-life estimates.
 
-**Portfolio status: DEFER as a standalone product; PACKAGE/EXTEND by default.** The current plan treats this as a shared analytics capability that should live with an accountable existing owner and be consumed by asset-specific products. This repository documents the proposed boundary and package-entry criteria; it does not authorize a separate deployed service.
+**Product status: concept documentation.** Product ownership, intended consumers, and possible delivery forms remain open for discovery. This repository records the capability idea and research context; it does not establish a separate service, package, or implementation.
 
 ## Capability concept
 
@@ -24,9 +24,9 @@ Consumers retain ownership of telemetry ingestion, asset identity, asset-specifi
 
 A predicted anomaly is not a confirmed failure; a remaining-useful-life estimate is not a guarantee. Maintenance and safety decisions remain with qualified operators and asset owners.
 
-## Package-first disposition
+## Open questions
 
-The current portfolio decision is to defer a standalone repository or service and prefer packaging or extending the existing owner. Before a package is approved, it needs an accountable maintainer, at least two confirmed consumers, a stable versioned contract, dependency/runtime/compatibility policy, conformance tests, and evidence that a package is the smallest suitable distribution form.
+The intended users, accountable owner, relationship to existing products, and most suitable delivery form have not been established. Whether the capability belongs within an existing product, is distributed as a reusable component, or takes another form remains open. Any future decision should be supported by validated needs, ownership clarity, source permissions, and evidence from intended users.
 
 ## Current status
 
@@ -43,7 +43,7 @@ No architecture, data model, sensor standard, signal-processing method, algorith
 - [Capability scope](docs/product-scope.md)
 - [Competitive landscape](docs/competitive-landscape.md)
 - [Naming and brand research](docs/naming-and-brand.md)
-- [Discovery and package validation](docs/discovery-and-validation.md)
+- [Discovery and validation](docs/discovery-and-validation.md)
 
 ## Product description
 

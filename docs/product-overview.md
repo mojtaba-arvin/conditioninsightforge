@@ -24,7 +24,7 @@ The number and identity of real consumers, the shared maintenance burden, and th
 
 No concrete adopter is confirmed by this documentation. Candidate consumer categories may include industrial asset-monitoring products, predictive-maintenance workflows, equipment reliability tools, and domain-specific analytics products.
 
-A planned consumer mapping is not proof of adoption. Package entry requires at least two concrete consumers and explicit confirmation from the accountable maintainer.
+Potential users and consuming products remain unconfirmed. The intended audience, ownership, and relationship to other products require direct discovery.
 
 ## Reusable capability areas
 
@@ -69,15 +69,15 @@ The exact output contract and provenance requirements have not been selected.
 ## What is not established yet
 
 This documentation does not select:
-- canonical package owner or repository home;
+- accountable product owner and long-term home;
 - two confirmed consumers or their adoption commitments;
 - supported sensor families, formats, units, or sampling conditions;
 - feature definitions or baseline methodology;
 - fault taxonomy or anomaly thresholds;
 - degradation or remaining-useful-life methods;
 - model providers, algorithms, or accuracy targets;
-- programming languages, runtimes, package format, or versioning policy;
+- programming languages, runtimes, distribution format, or versioning policy;
 - technical architecture, data model, or delivery topology; or
 - any safety or maintenance decision authority.
 
-These remain open discovery and package-governance topics.
+These remain open product, ownership, and delivery questions.

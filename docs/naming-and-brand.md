@@ -16,7 +16,7 @@ ConditionInsightForge is the working identity currently used by this repository.
 - “Analytics pack” is a generic suffix and does not communicate a stable product identity.
 - “Asset health” is a clear capability concept; “industrial” can remain in the descriptor.
 - The name should not imply a second telemetry platform or an end-to-end monitoring service.
-- A package identity should remain usable across multiple consuming products and supported runtimes.
+- A product identity should remain understandable across its intended audiences and any future distribution forms.
 - The name should not imply fault certainty, guaranteed remaining life, or safety certification.
 
 ## Alternative naming directions considered
@@ -37,7 +37,7 @@ A GitHub repository-name search for `conditioninsightforge` was recorded as retu
 
 Package registries, distribution identifiers, OCI names, domains, social handles, competitor similarity, and trademarks were not verified. These checks should be scoped after supported runtimes and distribution surfaces are decided.
 
-No external package name, domain, social handle, OCI name, or trademark is recorded as reserved.
+No external distribution identifier, domain, social handle, OCI name, or trademark is recorded as reserved.
 
 ## Deferred scorecard
 
@@ -50,11 +50,11 @@ The naming research retained these evaluation criteria and weights, but delibera
 | Clarity and discoverability | 15 | Preliminary assessment only. |
 | Concision and memorability | 10 | Preliminary assessment only. |
 | Future-proofing | 10 | Preliminary assessment only. |
-| Package/CLI portability | 10 | Distribution model and registry checks pending. |
+| Distribution portability | 10 | Distribution model and identifier checks pending. |
 | Pronunciation and typing | 5 | Intended-audience review pending. |
 | Preliminary brand/trademark risk | 10 | Trademark screening pending. |
 | **Total** | **100** | **Not scored.** |
 
 ## Status
 
-ConditionInsightForge remains a provisional working name. No final naming approval, trademark clearance, package/domain reservation, or completed brand-availability assessment is claimed here.
+ConditionInsightForge remains a provisional working name. No final naming approval, trademark clearance, distribution identifier/domain reservation, or completed brand-availability assessment is claimed here.
