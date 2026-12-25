@@ -10,7 +10,7 @@ The observations below were recorded in research dated **2026-12-16**. They shou
 
 | Product | Relevant overlap noted in the research | Differentiation to investigate | First-party reference |
 |---|---|---|---|
-| Siemens Senseye | Industrial predictive maintenance and asset reliability. | Investigate reusable analytics primitives as a package boundary, rather than a full monitoring or SaaS suite. | [Siemens Senseye](https://www.siemens.com/global/en/products/services/digital-enterprise-services/analytics-services/senseye-predictive-maintenance.html) |
+| Siemens Senseye | Industrial predictive maintenance and asset reliability. | Investigate whether reusable analytics can address a distinct need without implying a full monitoring or SaaS suite. | [Siemens Senseye](https://www.siemens.com/global/en/products/services/digital-enterprise-services/analytics-services/senseye-predictive-maintenance.html) |
 | Augury | Machine health and predictive maintenance. | Preserve the distinction from a service implying proprietary sensors or end-to-end monitoring. | [Augury](https://www.augury.com/) |
 | SKF | Rotating-equipment condition monitoring and reliability products. | Clarify whether reusable features and contracts are valuable across multiple consumer products. | [SKF](https://www.skf.com/) |
 
@@ -21,7 +21,7 @@ The proposal suggests:
 2. **Consumer-owned telemetry.** The capability consumes authorized data supplied by its owner rather than creating another telemetry platform.
 3. **Context-aware interpretation.** Asset identity and operating conditions remain important to baseline and fault interpretation.
 4. **Evidence with uncertainty.** Anomaly, degradation, and RUL outputs require provenance and limitations.
-5. **Package-first governance.** The preferred disposition is PACKAGE/EXTEND, not a standalone service absent proven need.
+5. **Unresolved delivery form.** Whether the capability belongs within an existing product, a reusable component, a service, or another form remains an open question.
 
 These are positioning hypotheses, not evidence of technical superiority or validated market differentiation.
 
